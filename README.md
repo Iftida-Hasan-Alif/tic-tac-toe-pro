@@ -1,14 +1,21 @@
-# Tic-Tac-Toe Pro
+Tic-Tac-Toe Pro
 
 A modern, responsive Tic-Tac-Toe game built with HTML, CSS, and JavaScript.
 
-## Features
+##Features
 
-- **Two Game Modes**:
-    - **Play vs Friend**: Local multiplayer mode.
-    - **Play vs Computer**: Challenge an unbeatable AI (Minimax algorithm).
-- **Responsive Design**: Works seamlessly on desktop and mobile devices.
-- **Modern UI**: Dark theme with smooth animations and glassmorphism effects.
+- Two Game Modes:
+    - Play vs Friend: Local multiplayer mode.
+    - Play vs Computer: Challenge an unbeatable AI (Minimax algorithm).
+- Responsive Design: Works seamlessly on desktop and mobile devices.
+- Modern UI: Dark theme with smooth animations and glassmorphism effects.
+
+## Screenshots
+
+<div style="display: flex; gap: 10px;">
+  <img src="screenshots/menu.png" alt="Menu Screen" width="45%">
+  <img src="screenshots/win.png" alt="Win Screen" width="45%">
+</div>
 
 ## How to Play
 
