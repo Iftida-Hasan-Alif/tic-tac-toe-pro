@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tic-Tac-Toe Pro</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Menu Screen -->
+        <div id="menu" class="screen active">
+            <h1 class="title">TIC <span class="highlight">TAC</span> TOE</h1>
+            <div class="mode-selection">
+                <button class="btn primary" onclick="startGame('friend')">
+                    <span class="icon">👥</span> Play vs Friend
+                </button>
+                <button class="btn secondary" onclick="startGame('computer')">
+                    <span class="icon">🤖</span> Play vs Computer
+                </button>
+            </div>
+        </div>
+
+        <!-- Game Screen -->
+        <div id="game" class="screen hidden">
+            <div class="header">
+                <div class="turn-indicator" id="turnIndicator">
+                    Player <span id="currentPlayer">X</span>'s Turn
+                </div>
+                <button class="btn-small" onclick="showMenu()">Menu</button>
+            </div>
+
+            <div class="board" id="board">
+                <div class="cell" data-index="0"></div>
+                <div class="cell" data-index="1"></div>
+                <div class="cell" data-index="2"></div>
+                <div class="cell" data-index="3"></div>
+                <div class="cell" data-index="4"></div>
+                <div class="cell" data-index="5"></div>
+                <div class="cell" data-index="6"></div>
+                <div class="cell" data-index="7"></div>
+                <div class="cell" data-index="8"></div>
+            </div>
+
+            <div class="controls">
+                <button class="btn restart" onclick="resetGame()">Restart Game</button>
+            </div>
+        </div>
+
+        <!-- Result Modal -->
+        <div id="resultModal" class="modal hidden">
+            <div class="modal-content">
+                <h2 id="resultMessage">Player X Wins!</h2>
+                <div class="modal-actions">
+                    <button class="btn primary" onclick="resetGame(); closeModal()">Play Again</button>
+                    <button class="btn secondary" onclick="showMenu(); closeModal()">Main Menu</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
